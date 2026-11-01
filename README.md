@@ -1,4 +1,4 @@
-# Toyota (toyota)
+# Toyota
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,126 +66,188 @@
 
 Toyota Motor Corporation is a Japanese multinational automotive manufacturer that designs, manufactures, and sells vehicles, including cars, trucks, and buses. Founded in 1937, Toyota has become one of the largest automakers in the world, known for its reliability, innovation, and commitment to sustainability. Toyota's developer platform (developer.eig.toyota.com) provides APIs for vehicle lifecycle management, telematics and connected services, dealer data, and fleet management for business partners, dealers, fleet operators, and developers building mobility applications. Toyota's product lineup includes hybrids like the Prius, trucks like the Tacoma, and EVs including the bZ4X.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/toyota/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/toyota/refs/heads/main/apis.yml)
+**Areas:** Automobiles · Cars · Vehicles · Connected Vehicles · Telematics · Fleet Management · Electric Vehicles
 
-## Scope
+## Toyota on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Toyota is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toyota/](https://apis.io/providers/toyota/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (14)
 
-- Automobiles
-- Cars
-- Vehicles
-- Connected Car
-- Telematics
-- Fleet Management
-- Electric Vehicles
+- [Toyota Dealers API](https://apis.io/apis/toyota/toyota-dealers/) — Toyota Dealers API enables searching and retrieving dealer information including location, hours, services offered, and inventory. Supports dealer locator…
+- [Toyota Climate API](https://apis.io/apis/toyota/toyota-climate-api/) — Climate control management
+- [Toyota Electric API](https://apis.io/apis/toyota/toyota-electric-api/) — Electric and hybrid vehicle battery data
+- [Toyota Fleet API](https://apis.io/apis/toyota/toyota-fleet-api/) — Fleet vehicle management operations
+- [Toyota Health API](https://apis.io/apis/toyota/toyota-health-api/) — Vehicle health and diagnostics
+- [Toyota History API](https://apis.io/apis/toyota/toyota-history-api/) — Service history
+- [Toyota Location API](https://apis.io/apis/toyota/toyota-location-api/) — Vehicle location services
+- [Toyota Notifications API](https://apis.io/apis/toyota/toyota-notifications-api/) — Vehicle notification management
+- [Toyota Remote API](https://apis.io/apis/toyota/toyota-remote-api/) — Remote vehicle commands
+- [Toyota Status API](https://apis.io/apis/toyota/toyota-status-api/) — Vehicle status and diagnostics
+- [Toyota Subscriptions API](https://apis.io/apis/toyota/toyota-subscriptions-api/) — Connected service and satellite radio subscriptions
+- [Toyota Telemetry API](https://apis.io/apis/toyota/toyota-telemetry-api/) — Real-time vehicle telemetry data
+- [Toyota Trips API](https://apis.io/apis/toyota/toyota-trips-api/) — Trip history and driving data
+- [Toyota Vehicles API](https://apis.io/apis/toyota/toyota-vehicles-api/) — Vehicle registration and management
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-25
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### Toyota Vehicle API
+GraphQL schemas.
 
-Toyota Vehicle API provides lifecycle information for vehicles from initial order through retail sale. Enables dealers, fleet managers, and authorized business partners to access vehicle inventory, order status, and vehicle configuration data for Toyota North America vehicles.
+- [Moved to /providers/toyota/](https://apis.io/graphqls/toyota/toyota-graphql/)
 
-- **Human URL:** [https://developer.eig.toyota.com/apis/vehicle](https://developer.eig.toyota.com/apis/vehicle)
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Automotive
-- Vehicles
-- Connected Car
-- Vehicle Lifecycle
-- Dealer
+- [Toyota Agentic Access](https://apis.io/agentic-access/toyota/toyota-agentic-access/)
 
-#### Properties
+#### JSON Schema (2)
 
-- [Documentation](https://developer.eig.toyota.com/apis/vehicle)
-- [OpenAPI](openapi/toyota-vehicle-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+The data models the API reads and writes.
 
-### Toyota Telematics API
+- [Toyota Electric Status](https://apis.io/schemas/toyota/toyota-electric-status/)
+- [Toyota Vehicle](https://apis.io/schemas/toyota/toyota-vehicle/)
 
-Toyota Telematics API provides details related to connected services, satellite radio subscriptions, and vehicle health data for enrolled vehicles based on Unit ID or VIN. Supports fleet management, rental car operations, and telematics insurance use cases.
+#### JSON Structure (1)
 
-- **Human URL:** [https://developer.eig.toyota.com/apis/telematics](https://developer.eig.toyota.com/apis/telematics)
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Toyota Vehicle Structure](https://apis.io/json-structure/toyota/toyota-vehicle-structure/)
 
-- Automotive
-- Telematics
-- Connected Car
-- Fleet Management
-- Vehicle Health
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://developer.eig.toyota.com/apis/telematics)
-- [OpenAPI](openapi/toyota-telematics-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/toyota-telematics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/toyota-telematics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Toyota Context](https://apis.io/jsonld/toyota/toyota-context/)
 
-### Toyota Connected Services API
+#### Vocabulary (1)
 
-Toyota Connected Services API enables authorized applications to access real-time vehicle status, remote control features, location data, electric vehicle charging status, climate control, and trip history for Toyota and Lexus connected vehicles.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://developer.eig.toyota.com/](https://developer.eig.toyota.com/)
+- [Toyota Vocabulary](https://apis.io/vocabularies/toyota/toyota-vocabulary/)
 
-#### Tags
+#### Examples (2)
 
-- Automotive
-- Connected Car
-- Remote Control
-- Vehicle Status
-- EV
+Example requests and responses.
 
-#### Properties
+- [Toyota Get Electric Status Example](https://apis.io/examples/toyota/toyota-get-electric-status-example/)
+- [Toyota Send Remote Command Example](https://apis.io/examples/toyota/toyota-send-remote-command-example/)
 
-- [Documentation](https://developer.eig.toyota.com/)
-- [OpenAPI](openapi/toyota-connected-services-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/toyota-connected-services.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/toyota-connected-services.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (15)
 
-### Toyota Dealers API
+Postman and Open Collection request collections.
 
-Toyota Dealers API enables searching and retrieving dealer information including location, hours, services offered, and inventory. Supports dealer locator applications and service scheduling integrations for Toyota and Lexus dealers.
+- [Toyota Connected Services Climate API](https://apis.io/collections/toyota/open-toyota-climate-api/)
+- [Toyota Connected Services API](https://apis.io/collections/toyota/open-toyota-connected-services/)
+- [Toyota Connected Services Climate Electric API](https://apis.io/collections/toyota/open-toyota-electric-api/)
+- [Toyota Connected Services Climate Fleet API](https://apis.io/collections/toyota/open-toyota-fleet-api/)
+- [Toyota Connected Services Climate Health API](https://apis.io/collections/toyota/open-toyota-health-api/)
+- [Toyota Connected Services Climate History API](https://apis.io/collections/toyota/open-toyota-history-api/)
+- [Toyota Connected Services Climate Location API](https://apis.io/collections/toyota/open-toyota-location-api/)
+- [Toyota Connected Services Climate Notifications API](https://apis.io/collections/toyota/open-toyota-notifications-api/)
+- [Toyota Connected Services Climate Remote API](https://apis.io/collections/toyota/open-toyota-remote-api/)
+- [Toyota Connected Services Climate Status API](https://apis.io/collections/toyota/open-toyota-status-api/)
+- [Toyota Connected Services Climate Subscriptions API](https://apis.io/collections/toyota/open-toyota-subscriptions-api/)
+- [Toyota Telematics API](https://apis.io/collections/toyota/open-toyota-telematics/)
+- [Toyota Connected Services Climate Telemetry API](https://apis.io/collections/toyota/open-toyota-telemetry-api/)
+- [Toyota Connected Services Climate Trips API](https://apis.io/collections/toyota/open-toyota-trips-api/)
+- [Toyota Connected Services Climate Vehicles API](https://apis.io/collections/toyota/open-toyota-vehicles-api/)
 
-- **Human URL:** [https://developer-sb.eig.toyota.com/apis/dealer](https://developer-sb.eig.toyota.com/apis/dealer)
+#### Governance rules (2)
 
-#### Tags
+Spectral rulesets for the provider's contracts.
 
-- Automotive
-- Dealers
-- Dealer Locator
-- Service
-- Inventory
+- [Toyota — jsonschema rules](https://apis.io/rules/toyota/toyota-jsonschema-spectral-rules/)
+- [Toyota API Rules](https://apis.io/rules/toyota/toyota-spectral-rules/)
 
-#### Properties
+#### Security (3)
 
-- [Documentation](https://developer-sb.eig.toyota.com/apis/dealer)
-- [Postman Collection](collections/toyota-connected-services.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/toyota-connected-services.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/toyota-telematics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/toyota-telematics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-## Common Properties
+- [Toyota Authentication](https://apis.io/security/toyota/toyota-authentication/)
+- [Toyota Domain Security](https://apis.io/security/toyota/toyota-domain-security/)
+- [Toyota Vulnerability Disclosure](https://apis.io/security/toyota/toyota-vulnerability-disclosure/)
 
-- [GitHub Organization](https://github.com/TOYOTA)
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Toyota Plans Pricing](https://apis.io/plans/toyota/toyota-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Toyota Rate Limits](https://apis.io/rate-limits/toyota/toyota-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Toyota Finops](https://apis.io/finops/toyota/toyota-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://developer.eig.toyota.com/)
-- [Developer](https://developer.eig.toyota.com/)
 - [Documentation](https://developer.eig.toyota.com/apis)
-- [LinkedIn](https://www.linkedin.com/company/toyota-motor-corporation)
-- [Rules](rules/toyota-spectral-rules.yml)
-- [Vocabulary](vocabulary/toyota-vocabulary.yml)
-- [J S O N L D Context](json-ld/toyota-context.jsonld)
+- [Blog](https://pressroom.toyota.com/feed/)
+- [GitHub](https://github.com/TOYOTA)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 29.7** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 54.0 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 5.3 |
+
+**Agent readiness 17.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toyota/](https://apis.io/providers/toyota/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Toyota: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toyota/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
