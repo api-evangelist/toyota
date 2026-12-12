@@ -93,24 +93,37 @@ Everything profiled for Toyota is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/toyota/](https://apis.io/graphqls/toyota/toyota-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Toyota Agentic Access](https://apis.io/agentic-access/toyota/toyota-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (21)
 
 The data models the API reads and writes.
 
+- [ClimateCommand](https://apis.io/schemas/toyota/toyota-climate-command/)
+- [ClimateSettings](https://apis.io/schemas/toyota/toyota-climate-settings/)
+- [ClimateStatus](https://apis.io/schemas/toyota/toyota-climate-status/)
+- [ConnectedVehicle](https://apis.io/schemas/toyota/toyota-connected-vehicle/)
+- [ConnectedVehicleList](https://apis.io/schemas/toyota/toyota-connected-vehicle-list/)
 - [Toyota Electric Status](https://apis.io/schemas/toyota/toyota-electric-status/)
+- [NotificationList](https://apis.io/schemas/toyota/toyota-notification-list/)
+- [RefreshStatus](https://apis.io/schemas/toyota/toyota-refresh-status/)
+- [RemoteCommand](https://apis.io/schemas/toyota/toyota-remote-command/)
+- [ServiceHistoryList](https://apis.io/schemas/toyota/toyota-service-history-list/)
+- [TripHistoryList](https://apis.io/schemas/toyota/toyota-trip-history-list/)
+- [TripList](https://apis.io/schemas/toyota/toyota-trip-list/)
 - [Toyota Vehicle](https://apis.io/schemas/toyota/toyota-vehicle/)
+- [VehicleEnrollmentRequest](https://apis.io/schemas/toyota/toyota-vehicle-enrollment-request/)
+- [VehicleHealth](https://apis.io/schemas/toyota/toyota-vehicle-health/)
+- [VehicleList](https://apis.io/schemas/toyota/toyota-vehicle-list/)
+- [VehicleLocation](https://apis.io/schemas/toyota/toyota-vehicle-location/)
+- [VehiclePosition](https://apis.io/schemas/toyota/toyota-vehicle-position/)
+- [VehicleStatus](https://apis.io/schemas/toyota/toyota-vehicle-status/)
+- [VehicleSubscriptions](https://apis.io/schemas/toyota/toyota-vehicle-subscriptions/)
+- [VehicleTelemetry](https://apis.io/schemas/toyota/toyota-vehicle-telemetry/)
 
 #### JSON Structure (1)
 
@@ -157,11 +170,30 @@ Postman and Open Collection request collections.
 - [Toyota Connected Services Climate Trips API](https://apis.io/collections/toyota/open-toyota-trips-api/)
 - [Toyota Connected Services Climate Vehicles API](https://apis.io/collections/toyota/open-toyota-vehicles-api/)
 
-#### Governance rules (2)
+#### Overlays (13)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Toyota Climate Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-climate-api-phrasing-overlay/)
+- [Toyota Electric Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-electric-api-phrasing-overlay/)
+- [Toyota Fleet Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-fleet-api-phrasing-overlay/)
+- [Toyota Health Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-health-api-phrasing-overlay/)
+- [Toyota History Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-history-api-phrasing-overlay/)
+- [Toyota Location Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-location-api-phrasing-overlay/)
+- [Toyota Notifications Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-notifications-api-phrasing-overlay/)
+- [Toyota Remote Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-remote-api-phrasing-overlay/)
+- [Toyota Status Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-status-api-phrasing-overlay/)
+- [Toyota Subscriptions Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-subscriptions-api-phrasing-overlay/)
+- [Toyota Telemetry Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-telemetry-api-phrasing-overlay/)
+- [Toyota Trips Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-trips-api-phrasing-overlay/)
+- [Toyota Vehicles Api Phrasing Overlay](https://apis.io/overlays/toyota/toyota-vehicles-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Toyota — jsonschema rules](https://apis.io/rules/toyota/toyota-jsonschema-spectral-rules/)
+- [Toyota API Rules](https://apis.io/rules/toyota/toyota-rules/)
 - [Toyota API Rules](https://apis.io/rules/toyota/toyota-spectral-rules/)
 
 #### Security (3)
@@ -197,22 +229,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://developer.eig.toyota.com/)
 - [Documentation](https://developer.eig.toyota.com/apis)
 - [Blog](https://pressroom.toyota.com/feed/)
+- [Security](https://hackerone.com/toyota)
 - [GitHub](https://github.com/TOYOTA)
 
 ## API Evangelist rating
 
-**Kin Score 29.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 54.0 |
+| Contract quality | 58.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 25.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -222,7 +255,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -235,6 +268,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
