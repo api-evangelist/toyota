@@ -226,8 +226,10 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://developer.eig.toyota.com/)
+- [Website](https://www.toyota.com)
 - [Documentation](https://developer.eig.toyota.com/apis)
+- [API reference](https://developer.eig.toyota.com/apis)
+- [Support](https://support.toyota.com/s/?language=en_US)
 - [Blog](https://pressroom.toyota.com/feed/)
 - [Security](https://hackerone.com/toyota)
 - [GitHub](https://github.com/TOYOTA)
